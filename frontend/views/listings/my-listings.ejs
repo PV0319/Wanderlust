@@ -1,0 +1,39 @@
+<%layout("/layouts/boilerplate.ejs")%>
+
+<div class="row mt-3">
+  <div class="col-8 offset-2">
+    <h3><b>My Listings</b></h3>
+  </div>
+</div>
+
+<% if (myListings.length === 0) { %>
+  <div class="row mt-3">
+    <div class="col-8 offset-2">
+      <p>You haven't created any listings yet. <a href="/listings/new">Create one now</a>.</p>
+    </div>
+  </div>
+<% } %>
+
+<div class="row row-cols-lg-3 row-cols-md-2 row-cols-sm-1 mt-3">
+  <% for (let listing of myListings) { %>
+    <div class="card col listing-card">
+      <a href="/listings/<%= listing._id %>" class="listing-link">
+        <img src="<%= listing.image[0].url %>" class="card-img-top" alt="listing_image" style="height: 20rem">
+        <div class="card-img-overlay"></div>
+      </a>
+      <div class="card-body">
+        <p class="card-text">
+          <b><%= listing.title %></b>
+          <br>
+          &#8377;<%= listing.price.toLocaleString("en-IN") %>/night
+        </p>
+        <div class="d-flex justify-content-between mt-2">
+          <a href="/listings/<%= listing._id %>/edit" class="btn btn-sm btn-dark">Edit</a>
+          <form method="POST" action="/listings/<%= listing._id %>?_method=DELETE" onsubmit="return confirm('Delete this listing?');">
+            <button class="btn btn-sm btn-outline-dark">Delete</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  <% } %>
+</div>
