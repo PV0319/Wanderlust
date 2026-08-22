@@ -102,7 +102,7 @@ WanderLust/
 7. [Homepage](screenshots/homepage.png)
 8. [Listing detail](screenshots/listing_detail.png)
 9. [Create new listing page](screenshots/create_listings.png)
-10. [Listing map detail](screenshots/listing_map_-detail.png)
+10. [Listing map detail](screenshots/listing_map_detail.png)
 11. [Bookings page](screenshots/bookings.png)
 12. [My listings page](screenshots/my_listings_page.png)
 13. [Wishlist page](screenshots/wishlist.png)
