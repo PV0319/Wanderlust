@@ -3,13 +3,13 @@
 
 A full-stack Airbnb-inspired accommodation booking platform built with Node.js, Express, MongoDB, and EJS. Users can browse listings, search and filter destinations, book stays, leave reviews, save favorites to a wishlist, and manage their own listings as a host.
 
-##Screenshots
+## Screenshots
 <img width="1920" height="965" alt="image" src="https://github.com/user-attachments/assets/bb223ba4-ca5e-421a-91b5-19cb0030ea0c" />
 <img width="1920" height="965" alt="image" src="https://github.com/user-attachments/assets/720a7b42-55fc-4784-9732-230998490a30" />
 <img width="1920" height="965" alt="image" src="https://github.com/user-attachments/assets/7d5c0b51-c5e1-4ce5-87e4-d08597826c30" />
 <img width="1920" height="965" alt="image" src="https://github.com/user-attachments/assets/0f1a56d3-7388-4fd4-9317-79063d5ae880" />
 <img width="1920" height="941" alt="image" src="https://github.com/user-attachments/assets/92e0e2e3-de82-4ea3-a008-7d7ab1d22609" />
-<img width="1920" height="941" alt="image" src="https://github.com/user-attachments/assets/37a86195-2202-49c4-a636-19243723a567" />
+<img width="1920" height="965" alt="image" src="https://github.com/user-attachments/assets/dcd152e1-32e3-40c7-862a-e6a5a2562668" />
 <img width="1920" height="965" alt="image" src="https://github.com/user-attachments/assets/110a0902-ad0f-4bdc-812f-2dfb5b134a2c" />
 
 ## Features
